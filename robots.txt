@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://buytissuepaper.com/sitemap.xml
